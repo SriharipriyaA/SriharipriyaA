@@ -1,5 +1,5 @@
-# Hi, I’m Srihari Priya! 💫 About Me:
-About Me:<br><br>💻 Final-year CSE student passionate about solving problems through tech<br>📚 Skilled in C, C++, backend development, and data analytics<br>🚀 Built projects like a Train Reservation System, Patient Data Management System, and Online Job Portal (Hackathon Winner 🏆)<br>📊 Exploring cloud computing, Power BI, and data visualization<br>🌱 Currently diving deeper into AI/ML and AWS CloudWatch<br>🖥️ Check out my work in my [Portfolio](https://6888a782e35dc4c31f600b3d--sriharipriya.netlify.app/)<br>🤝 Love collaborating and learning with others in tech
+# Hi, I’m Srihari Priya! 
+💫 About Me:<br><br>💻 Final-year CSE student passionate about solving problems through tech<br>📚 Skilled in C, C++, backend development, and data analytics<br>🚀 Built projects like a Train Reservation System, Patient Data Management System, and Online Job Portal (Hackathon Winner 🏆)<br>📊 Exploring cloud computing, Power BI, and data visualization<br>🌱 Currently diving deeper into AI/ML and AWS CloudWatch<br>🖥️ Check out my work in my [Portfolio](https://6888a782e35dc4c31f600b3d--sriharipriya.netlify.app/)<br>🤝 Love collaborating and learning with others in tech
 
 
 ## 🌐 Socials:
